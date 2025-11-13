@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí - Dr. Juan Pérez</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style> 
+        .sobre-fondo-especial {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('img/biblioteca.jpg') center/cover fixed; 
+            padding: 80px 5%;
+        }
+        .mision-vision {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            margin-top: 40px;
+            text-align: left;
+        }
+        .mision-vision div {
+            flex: 1;
+            padding: 20px;
+            border-left: 4px solid var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Dr. Juan Pérez</h1>
+            <p>Estudio Jurídico</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="servicios.html">Servicios</a></li> 
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="sobre sobre-fondo-especial fade-in-section is-visible">
+            <h2>Acerca de mi persona y mi trayectoria 🧑‍⚖️</h2>
+            <div class="perfil">
+                <img src="img/themis.png" alt="Foto formal del Dr. Juan Pérez"> <div>
+                    <p>Con más de diez años de práctica legal, he dedicado mi carrera a ofrecer soluciones jurídicas sólidas y éticas. Mi enfoque se centra en la prevención de conflictos y la defensa rigurosa de los intereses de mis clientes.</p>
+                    <p>Soy egresado de la Universidad Nacional y cuento con un postgrado en Derecho Corporativo, lo que me permite manejar casos complejos con una visión integral del impacto legal y económico.</p>
+                </div>
+            </div>
+            
+            <div class="mision-vision">
+                <div>
+                    <h3>Nuestra Misión</h3>
+                    <p>Ofrecer asesoría legal de excelencia, basada en la honestidad, la transparencia y el compromiso inquebrantable con la justicia.</p>
+                </div>
+                <div>
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser un estudio jurídico referente en el país, reconocido por la calidad humana y técnica de nuestro equipo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Estudio Jurídico Dr. Juan Pérez. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script defer src="script.js"></script> 
+</body>
+</html>

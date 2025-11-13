@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Jurídico Dr. Juan Pérez | Inicio</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <style>
+        .hero {
+            position: relative;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('img/justicia-hero.jpg') center/cover no-repeat; 
+            color: white;
+            padding: 150px 5%;
+            text-align: center;
+            height: 80vh; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+        
+        .hero-buttons a {
+            margin: 0 10px;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+            display: inline-block;
+        }
+        .btn-principal {
+            background-color: var(--primary-color);
+            color: white;
+            border: 2px solid var(--primary-color);
+        }
+        .btn-principal:hover {
+            background-color: #800000;
+        }
+        .btn-secundario {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        .btn-secundario:hover {
+            background-color: white;
+            color: var(--primary-color);
+        }
+
+        .confianza-section {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 5%;
+            background-color: var(--background-light);
+            text-align: center;
+        }
+        .confianza-item {
+            max-width: 250px;
+        }
+        .confianza-item h4 {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+        .confianza-item p {
+            font-weight: bold;
+            color: #555;
+        }
+        
+        .introduccion {
+            padding: 60px 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .introduccion h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Dr. Juan Pérez</h1>
+            <p>Estudio Jurídico</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="servicios.html">Servicios</a></li> 
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="inicio" class="hero">
+            <h2>Soluciones Legales Sólidas y Éticas</h2>
+            <p>El Dr. Juan Pérez es su aliado estratégico en Derecho Civil, Penal y Corporativo. Confíe en más de 10 años de experiencia.</p>
+            <div class="hero-buttons">
+                <a href="contacto.html" class="btn-principal">Consulta Gratuita</a>
+                <a href="servicios.html" class="btn-secundario">Ver Servicios</a>
+            </div>
+        </section>
+
+        <section class="introduccion fade-in-section">
+            <h3>Su Caso es Nuestra Prioridad</h3>
+            <p>En el Estudio Jurídico Dr. Juan Pérez, entendemos la importancia de una defensa legal efectiva y preventiva. Nuestro compromiso es brindarle tranquilidad y los mejores resultados a través de un asesoramiento profesional y transparente.</p>
+            <a href="sobre-mi.html" class="button-link" style="margin-top: 20px;">Conozca Mi Historia</a>
+        </section>
+        
+        <section class="confianza-section fade-in-section">
+            <div class="confianza-item">
+                <h4>+10</h4>
+                <p>Años de Experiencia</p>
+            </div>
+            <div class="confianza-item">
+                <h4>95%</h4>
+                <p>Casos Exitosos</p>
+            </div>
+            <div class="confianza-item">
+                <h4>24/7</h4>
+                <p>Atención de Emergencia Penal</p>
+            </div>
+        </section>
+
+
+        <section id="areas-resumen" class="servicios fade-in-section">
+            <h2>Áreas Destacadas</h2>
+            <div class="cards">
+                <div class="card card-item">
+                    <h3>Derecho Civil 🏛️</h3>
+                    <p>Contratos, sucesiones, daños y perjuicios. Su patrimonio bien defendido.</p>
+                </div>
+                <div class="card card-item">
+                    <h3>Derecho Penal ⚖️</h3>
+                    <p>Defensa técnica en todas las instancias. Presunción de inocencia garantizada.</p>
+                </div>
+                <div class="card card-item">
+                    <h3>Derecho Corporativo 💼</h3>
+                    <p>Asesoría a empresas, compliance y negociaciones mercantiles.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="servicios.html" class="button-link">Ver todas las especialidades</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Estudio Jurídico Dr. Juan Pérez. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script defer src="script.js"></script> 
+</body>
+</html>

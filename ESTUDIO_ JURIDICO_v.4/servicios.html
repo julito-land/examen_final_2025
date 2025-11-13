@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Áreas de Práctica Legal | Dr. Juan Pérez</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <style>
+        .servicios-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('img/leyes.jpg') center/cover no-repeat;
+            color: white;
+            padding: 100px 5%;
+            text-align: center;
+        }
+        .servicios-header h2 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: white;
+            border-bottom: none;
+        }
+        .servicios-header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .servicios-main-content {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 5%;
+        }
+
+        .area-legal {
+            margin-bottom: 60px;
+            text-align: left;
+            padding: 30px;
+            background-color: var(--background-white);
+            border-radius: 10px;
+            box-shadow: var(--shadow-light);
+        }
+        .area-legal h3 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--background-light);
+            padding-bottom: 10px;
+        }
+
+        .sub-servicios-list {
+            list-style: none;
+            padding-left: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px 30px;
+        }
+        .sub-servicios-list li {
+            padding: 10px 0;
+            border-bottom: 1px dotted #ddd;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .sub-servicios-list li::before {
+            content: "✅"; 
+            margin-right: 10px;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+
+        .cta-servicios {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 50px 5%;
+            text-align: center;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+        .cta-servicios h3 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: white;
+            border-bottom: none;
+        }
+        .cta-servicios a {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: inline-block;
+        }
+        .cta-servicios a:hover {
+            background-color: #800000;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Dr. Juan Pérez</h1>
+            <p>Estudio Jurídico</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="servicios.html">Servicios</a></li> 
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="servicios-header">
+            <h2>Especialistas en la Defensa de sus Derechos 🎯</h2>
+            <p>Ofrecemos asesoramiento legal integral y especializado en las áreas más complejas del derecho. Nuestra experiencia es su mejor respaldo.</p>
+        </section>
+
+        <div class="servicios-main-content fade-in-section is-visible">
+
+            <section id="derecho-civil" class="area-legal">
+                <h3>🏛️ Derecho Civil y de Familia</h3>
+                <ul class="sub-servicios-list">
+                    <li>Litigios de Propiedad y Deslindes.</li>
+                    <li>Sucesiones, Herencias y Testamentos.</li>
+                    <li>Elaboración y Revisión de Contratos Civiles.</li>
+                    <li>Divorcios, Disolución de Bienes y Custodia.</li>
+                    <li>Indemnizaciones por Daños y Perjuicios.</li>
+                    <li>Arrendamientos y Desalojos.</li>
+                </ul>
+            </section>
+
+            <section id="derecho-corporativo" class="area-legal">
+                <h3>💼 Derecho Corporativo y Empresarial</h3>
+                <ul class="sub-servicios-list">
+                    <li>Constitución y Disolución de Sociedades.</li>
+                    <li>Fusiones, Adquisiciones y Joint Ventures.</li>
+                    <li>Gobierno Corporativo y Cumplimiento (Compliance).</li>
+                    <li>Asesoría en Contratos Comerciales (Suministro, Servicios).</li>
+                    <li>Protección de Propiedad Intelectual (Marcas y Patentes).</li>
+                    <li>Representación en Arbitrajes y Mediaciones Comerciales.</li>
+                </ul>
+            </section>
+
+            <section id="derecho-penal" class="area-legal">
+                <h3>⚖️ Derecho Penal y Penal Corporativo</h3>
+                <ul class="sub-servicios-list">
+                    <li>Defensa en Etapas de Investigación y Juicio.</li>
+                    <li>Asistencia a Detenidos 24/7.</li>
+                    <li>Delitos Económicos y Financieros.</li>
+                    <li>Querellas y Acusación Particular.</li>
+                    <li>Representación en Procesos de Comiso e Incautación.</li>
+                    <li>Derecho Penal Juvenil.</li>
+                </ul>
+            </section>
+
+            <section id="derecho-laboral" class="area-legal">
+                <h3>🛠️ Derecho Laboral y Administrativo</h3>
+                <ul class="sub-servicios-list">
+                    <li>Asesoría en Despidos y Liquidaciones.</li>
+                    <li>Litigios por Riesgos Laborales.</li>
+                    <li>Elaboración de Reglamentos Internos.</li>
+                    <li>Recursos contra Sanciones Administrativas.</li>
+                    <li>Asesoría en Contratación con el Estado.</li>
+                    <li>Gestión de Permisos y Licencias.</li>
+                </ul>
+            </section>
+
+        </div>
+        
+        <section class="cta-servicios">
+            <h3>¿Su caso requiere atención inmediata?</h3>
+            <p>Contáctenos hoy mismo para una consulta confidencial y evaluaremos su situación sin compromiso.</p>
+            <a href="contacto.html">Agendar Consulta</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Estudio Jurídico Dr. Juan Pérez. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script defer src="script.js"></script> 
+</body>
+</html>

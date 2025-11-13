@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Estudio Jurídico Dr. Juan Pérez</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .contacto-content {
+            padding: 40px 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1.5fr; 
+            gap: 30px;
+            text-align: left;
+            margin-top: 30px;
+        }
+        
+
+        .contacto-info {
+            padding: 20px;
+            background-color: var(--background-light);
+            border-radius: 8px;
+        }
+        .contacto-info p {
+            margin-bottom: 12px;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        .contacto-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+   
+        .mapa-container {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            height: 100%; 
+            min-height: 350px;
+        }
+        .mapa-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        
+        @media (max-width: 992px) {
+            .contacto-grid {
+                grid-template-columns: 1fr; 
+            }
+            .mapa-container {
+                 min-height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Dr. Juan Pérez</h1>
+            <p>Estudio Jurídico</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="servicios.html">Servicios</a></li> 
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contacto" class="contacto fade-in-section is-visible">
+            <h2>Hablemos de tu Caso 📞</h2>
+            <div class="contacto-content">
+                <div class="contacto-grid">
+                    
+                    <div class="contacto-form">
+                        <h3>Envíanos un Mensaje</h3>
+                        <form id="formContacto">
+                            <input type="text" id="nombre" name="nombre" placeholder="👤 Nombre completo" required>
+                            <input type="email" id="email" name="email" placeholder="✉️ Correo electrónico" required>
+                            <input type="tel" id="telefono" name="telefono" placeholder="📱 Teléfono (opcional)">
+                            <textarea id="mensaje" name="mensaje" placeholder="📝 Escribe tu mensaje y consulta..." required></textarea> 
+                            <button type="submit">Enviar Mensaje</button>
+                            <p id="form-message" class="hidden"></p>
+                        </form>
+                    </div>
+
+                    <div class="contacto-info">
+                        <h3>Datos y Horario de Atención</h3>
+                        <p><strong>Teléfono:</strong> <a href="tel:(+591) 1234567890">+591 3 1234567</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:contacto@juanperezabogado.com">contacto@juanperezabogado.com</a></p>
+                        <hr>
+                        <p><strong>Dirección:</strong> Av. Uruguay y primer anillo #100, Edificio Justicia, Oficina 5A, Ciudad Santa Cruz - Bolivia.</p>
+                        <p><strong>Horario:</strong> Lunes a Viernes de 9:00 a.m. a 1:00 p.m. y de 3:00 p.m. a 6:00 p.m.</p>
+                        <hr>
+                        <p class="nota-cita">Para una atención personalizada, es necesario agendar una cita previa.</p>
+                    </div>
+                    
+                    <div class="mapa-container">
+                        <h3>Nuestras oficinas</h3>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15317.026417758223!2d-63.18567584999999!3d-17.78184915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93f1e780491af0f9%3A0x77d13c72688b577!2sSanta%20Cruz%20de%20la%20Sierra%2C%20Bolivia!5e0!3m2!1sen!2sus!4v1633512345678!5m2!1sen!2sus" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Estudio Jurídico Dr. Juan Pérez. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script defer src="script.js"></script> 
+</body>
+</html>
